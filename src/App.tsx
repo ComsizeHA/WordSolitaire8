@@ -1,4 +1,4 @@
-import React, { useState, useRef, useCallback, useEffect } from 'react';
+import React, { useState, useRef, useCallback } from 'react';
 import type { GameCard, GameState } from './types';
 import { ALL_DATA } from './data';
 import './index.css';
